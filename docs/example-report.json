@@ -1,0 +1,16 @@
+{
+  "snapshot_loaded": true,
+  "cdc": {
+    "applied": 3,
+    "replayed": 0,
+    "checkpoint": 3
+  },
+  "validation": {
+    "source_count": 2,
+    "target_count": 2,
+    "source_hash": "5c21ccfcbd7b7aa46934a856b0ccd03e9dba44f23e95ca2b9cbcbf24164bbff8",
+    "target_hash": "5c21ccfcbd7b7aa46934a856b0ccd03e9dba44f23e95ca2b9cbcbf24164bbff8",
+    "mismatched_ids": [],
+    "cutover_ready_for_demo": true
+  }
+}
