@@ -1,0 +1,3 @@
+{"sequence":1,"op":"upsert","record":{"customer_no":1,"full_name":"Synthetic One Updated","region_code":"ny","active_flag":1}}
+{"sequence":2,"op":"delete","customer_no":2}
+{"sequence":3,"op":"upsert","record":{"customer_no":3,"full_name":"Synthetic Three","region_code":"tx","active_flag":0}}

@@ -1,0 +1,4 @@
+{"start_sequence":0,"records":[
+ {"customer_no":1,"full_name":"Synthetic One","region_code":"ny","active_flag":1},
+ {"customer_no":2,"full_name":"Synthetic Two","region_code":"ca","active_flag":1}
+]}
